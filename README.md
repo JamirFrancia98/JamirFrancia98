@@ -13,8 +13,8 @@ I care about clean domain models, tests and code that the next developer can rea
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[MiniCRM](https://github.com/JamirFrancia98/minicrm-laravel)** | CRM for small Italian sales teams: company lifecycle, automatic activity timeline, roles, GDPR export and anonymisation, Partita IVA / Codice Fiscale validation, bilingual IT/EN. 130 tests and CI. | Laravel 13 · Filament 5 · Pest · Larastan |
-| **[Sudoku Estudio](https://github.com/JamirFrancia98/sudoku)** | Developed in response to an unacceptable number of 30-second ads between Sudoku moves. Ad-free by design, with exactly one solution per board, three levels graded by human solving techniques and hints that explain their reasoning. **[▶ Play it](https://jamirfrancia98.github.io/sudoku/)** | TypeScript · Vite · Tailwind CSS · Web Workers · Vitest |
+| **[MiniCRM](https://github.com/JamirFrancia98/minicrm-laravel)** | CRM for small sales teams: company lifecycle, automated activity schedule, roles, export, and GDPR anonymization | Laravel 13 · Filament 5 · Pest · Larastan |
+| **[Sudoku Estudio](https://github.com/JamirFrancia98/sudoku)** |I developed it because 30-second ads drive me crazy. **[▶ Play it](https://jamirfrancia98.github.io/sudoku/)** | TypeScript · Vite · Tailwind CSS · Web Workers · Vitest |
 | **[WP Headless Portfolio](https://github.com/JamirFrancia98/wp-headless-portfolio)** | Headless e-commerce: WordPress + WooCommerce as the backend, a custom product-reviews plugin with its own REST API, and a Next.js storefront *(next sprint)*. | WordPress · WooCommerce · REST API · DDEV · Next.js |
 | **[AD Registros](https://github.com/JamirFrancia98/ad-registros-laravel)** | Inventory, sales and profit tracking for an iPhone resale business, with every phone tracked by IMEI from purchase to sale, plus an analytics dashboard. Built with Danny Olivera. | Laravel 12 · Filament 3 · Tailwind · Chart.js |
 
